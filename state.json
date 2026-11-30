@@ -1,5 +1,10 @@
 {
  "branches": {
+  "AnthonyBe/dolphin-robot-home-assistant": {
+   "fix/otp-profile-error": "c942f1315301a4fbc49e3af0c594abd2d09340bc",
+   "fix/status-log-message": "9f85ea07798fd71384f4658d0843500244a9e3ca",
+   "main": "4fe62415a1549e643f36ce756573a93266fa02ee"
+  },
   "ArTuPSly/dolphin-robot": {
    "develop": "3066ed530f94dffc423d99f42383c9e1659d4221",
    "main": "6b6d02a7c8173ba24d2a0a8aed7f8bbf7bbc6f92"
@@ -135,7 +140,7 @@
    "add-turn-on-and-off-services": "648707df07471f552f2dbc7d05cff863389d4218",
    "add-unit-of-measurement-to-cycle-time-left-sensor": "e52844c3e577f0901fe4a69dc15cd25a5fd75578",
    "add-validate-workflow-for-hacs": "97e99ad9c8ea0ced4a29d5ad79a3674030096a0b",
-   "custom-fixes": "6486d68665819a3f8b56c2301a5a982f6aaa3e9e",
+   "custom-fixes": "212b08002875c241433b6096bf727bc1a7597198",
    "develop": "a59ca0e7c0d51d0960f5a1be333597fed7b520b7",
    "develop-lordlala": "0de44eee37836e1fb6b6e13442a1151b2a78cd8b",
    "dw-develop": "9f5b5cd6a39ebe4fc9585aa16edb08c4616d322b",
@@ -349,8 +354,9 @@
    "patch-1": "c57d5f3253e299eb0db1c12d99688fa85d87eba4"
   }
  },
- "last_run": "2026-11-23T13:22:15Z",
+ "last_run": "2026-11-30T13:22:49Z",
  "network": {
+  "AnthonyBe/dolphin-robot-home-assistant": "sebr/dolphin-robot-home-assistant",
   "ArTuPSly/dolphin-robot": "sh00t2kill/dolphin-robot",
   "MENUT/dolphin-robot": "sh00t2kill/dolphin-robot",
   "Nick-Adams-AU/dolphin-robot": "sh00t2kill/dolphin-robot",
